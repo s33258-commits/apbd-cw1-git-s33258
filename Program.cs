@@ -1,2 +1,5 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿Console.Write("Enter a number: ");
+string input = Console.ReadLine();
+double number = double.Parse(input);
+
+Console.WriteLine($"Square: {StatisticsHelper.Square(number)}");
