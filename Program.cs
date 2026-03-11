@@ -5,6 +5,7 @@
     double number = double.Parse(input);
 
     Console.WriteLine($"Square: {StatisticsHelper.Square(number)}");
+    Console.WriteLine($"Average of {number} and 10 is: {StatisticsHelper.Average(number, 10)}");
 }
 catch (FormatException)
 {
